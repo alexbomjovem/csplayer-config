@@ -1,4 +1,4 @@
 {
-  "panel_url": "https://play.csbrasilia.com.br/panel/api",
-  "activation_url": "https://play.csbrasilia.com.br/panel"
+  "panel_url": "https://app.csbrasilia.com.br/api",
+  "activation_url": "https://app.csbrasilia.com.br"
 }
